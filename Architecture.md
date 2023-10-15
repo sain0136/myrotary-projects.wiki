@@ -10,7 +10,6 @@ Main Architecture:
 - Tailwind CSS
 - Vite
 - Chart.js
-- Niave UI
 - Vue Router 4
 - Pinia
 - Vuelidate
@@ -19,7 +18,7 @@ Main Architecture:
 - Vue-social-sharing
 - Pdfmake
 - Luxon
-
+- Iconify
  
 ## Backend
 - Adonis.js
